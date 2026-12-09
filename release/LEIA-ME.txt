@@ -1,0 +1,19 @@
+PSXDUKE3D-NET - Duke Nukem: Total Meltdown online (PS1)
+
+Voce precisa do seu proprio CD: Duke Nukem - Total Meltdown (USA), SLUS-00355,
+em formato .bin/.cue (Redump). Este pacote nao contem nenhum arquivo do jogo.
+
+COMO APLICAR
+  1. Arraste o .cue do jogo para cima do PSXDUKE3D-NET-patcher.exe
+     (ou rode: python PSXDUKE3D-NET-patcher.py "caminho\do\jogo.cue").
+  2. Escolha a versao:
+       1) Online com controle original
+       2) Online + controle DualShock (perfis MODERN e NUKEM2)
+  3. O CD com patch e criado numa pasta nova ao lado do original.
+     O CD original nao e alterado.
+
+O patcher confere se o CD e o correto antes de aplicar e verifica o resultado.
+
+COMO JOGAR ONLINE
+  Instrucoes do netbridge, fiacao e emulador:
+  https://github.com/play134/PSXDUKE3D-NET

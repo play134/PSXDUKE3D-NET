@@ -24,6 +24,10 @@ Não existe código-fonte do jogo: o patch é escrito em C (Psy-Q) e injetado no
 - **TURN SPEED de 1 a 10** no menu de opções.
 - Detalhes e tabela de botões: [analog/README.md](analog/README.md).
 
+## Download
+
+Baixe o patcher em **[Releases](https://github.com/play134/PSXDUKE3D-NET/releases)** e arraste o `.cue` do seu CD (USA, SLUS-00355) para cima do `PSXDUKE3D-NET-patcher.exe`. Ele confere o CD, pergunta a versão (controle original ou DualShock) e cria uma cópia com patch ao lado do original. O pacote contém só as diferenças do patch, nenhum arquivo do jogo.
+
 ## Compilar e aplicar
 
 Requisitos: Psy-Q SDK em `C:\psyq`, Python 3 e o CD original (bin/cue).
@@ -86,6 +90,7 @@ O histórico completo da investigação (endereços, bugs encontrados, testes) e
 | --- | --- |
 | `patch/` | Driver do link (`duke_link.c`), aplicação do patch e correções do cooperativo |
 | `analog/` | Controle DualShock (`modern.c`, `axis.c`) e build |
+| `release/` | `make_release.py` gera o patcher (`dist/PSXDUKE3D-NET-patcher.py`) a partir dos EXEs compilados |
 | `tools/` | `inject_exe.py`: grava o EXE com patch numa cópia do CD, com EDC/ECC |
 
 ## Créditos
