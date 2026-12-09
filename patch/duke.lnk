@@ -1,0 +1,13 @@
+	org	$8009e634
+
+text	group
+bss	group	bss
+
+	section	.rdata,text
+	section	.text,text
+	section	.data,text
+	section	.sdata,text
+	section	.sbss,bss
+	section	.bss,bss
+
+	include	"duke_link.obj"

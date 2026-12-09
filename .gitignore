@@ -1,0 +1,62 @@
+# --- Arquivos do jogo (copyright) - nunca publicar ---
+CD/
+cd_patched/
+cd_dualshock/
+*.bin
+*.cue
+*.iso
+*.exe
+*.dis
+SLUS_*
+
+# --- Saida de build ---
+*.obj
+*.map
+*.sym
+
+# --- Emulador / estado local ---
+.sentry-native/
+analog/emulator/
+analog/networkA/
+analog/networkB/
+
+# --- Python / versoes antigas (o historico fica no git) ---
+__pycache__/
+*.pyc
+patch/duke_link_pre_tick.c
+patch/duke_link_v1.c
+
+# --- Testes e automacao do emulador (uso local) ---
+analog/*.png
+analog/verification*.json
+analog/verify_*.py
+analog/test_*.py
+analog/setup_emulator.py
+analog/start_*.ps1
+analog/stop_*.ps1
+analog/emu.py
+analog/probe.lua
+# gerados pelo build
+analog/build.json
+analog/tuning.json
+
+# --- Ferramentas de depuracao (so o inject_exe.py e necessario) ---
+tools/*
+!tools/inject_exe.py
+
+# --- Material de teste no emulador (fica so local) ---
+*.png
+analog/verification*.json
+analog/verify_*.py
+analog/test_*.py
+analog/emu.py
+analog/probe.lua
+analog/setup_emulator.py
+analog/start_*.ps1
+analog/stop_*.ps1
+analog/build.json
+analog/tuning.json
+tools/dkstat.py
+tools/dkwatch.py
+tools/poke.py
+tools/tcpdelay.py
